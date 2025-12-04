@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minha Fintech</title>
+
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+<script>
+    tailwind.config = {
+    theme: {
+    extend: {
+    fontFamily: {
+        sans: ['Poppins', 'sans-serif'],
+    },
+    colors: {
+        primaria: '#222145',
+        'destaque-vermelho': '#c53f2f',
+        'destaque-verde': '#10b981',
+        'fundo-inicio': '#fafcf6',
+        'fundo-fim': '#f0f4ec', }
+    }
+    }
+}
+</script>
+
+</head>
+<body class="bg-gradient-to-br from-fundo-inicio to-fundo-fim min-h-screen text-primaria pb-24 font-sans">
+    <header class="bg-white border-b border-gray-100 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-8 py-6 flex items-center justify-between">
+            <div class="flex items-center gap-5">
+                <img src="./assets/images/user_imagem.png" alt="Avatar do Usuário" class="w-14 h-14 rounded-full object-cover border-2 border-primaria">
+                <div>
+                    <p class="text-sm text-gray-500">Bem-vindo de volta</p>
+                    <h1 class="text-xl font-semibold text-primaria">Mike Wazowski</h1>
+                </div>
+            </div>
+
+            <nav class="hidden md:flex items-center gap-3">
+                <button class="flex items-center gap-2 px-5 py-3 hover:bg-gray-100 rounded-lg transition-colors font-medium">
+                    <i data-lucide="home" class="w-5"></i>
+                    <span>Início</span>
+                </button>
+
+                <div class="relative group">
+                    <button class="flex items-center gap-2 px-5 py-3 hover:bg-gray-100 rounded-lg transition-colors font-medium">
+                        <i data-lucide="grid-3x3" class="w-5"></i>
+                        <span>Serviços</span>
+                        <i data-lucide="chevron-down" class="w-4 text-gray-500"></i>
+                    </button>
+                    <div class="opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 delay-100 absolute top-full right-0 mt-1 w-64 bg-white rounded-xl shadow-lg border border-gray-100 py-2 z-50">
+                        <a href="#" class="flex items-center gap-3 px-4 py-3 hover:bg-gray-50 text-sm font-medium text-primaria">
+                            <i data-lucide="arrow-up-right" class="w-5"></i> Transferir
+                        </a>
+                        <a href="#" class="flex items-center gap-3 px-4 py-3 hover:bg-gray-50 text-sm font-medium text-primaria">
+                            <i data-lucide="credit-card" class="w-5"></i> Meus Cartões
+                        </a>
+                        <a href="#" class="flex items-center gap-3 px-4 py-3 hover:bg-gray-50 text-sm font-medium text-primaria">
+                            <i data-lucide="send" class="w-5"></i> Pagar Conta
+                        </a>
+                    </div>
+                </div>
+
+                <div class="relative group">
+                    <button class="flex items-center gap-2 px-5 py-3 hover:bg-gray-100 rounded-lg transition-colors font-medium">
+                        <i data-lucide="user" class="w-5"></i>
+                        <span>Perfil</span>
+                        <i data-lucide="chevron-down" class="w-4 text-gray-500"></i>
+                    </button>
+                    <div class="opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 delay-100 absolute top-full right-0 mt-1 w-64 bg-white rounded-xl shadow-lg border border-gray-100 py-2 z-50">
+                        <a href="#" class="flex items-center gap-3 px-4 py-3 hover:bg-gray-50 text-sm font-medium text-primaria">
+                        <i data-lucide="settings" class="w-5"></i> Configurações
+                        </a>
+                        <div class="h-px bg-gray-100 my-2"></div>
+                        <a href="#" class="flex items-center gap-3 px-4 py-3 hover:bg-red-50 text-sm font-medium text-red-600">
+                        <i data-lucide="log-out" class="w-5"></i> Sair
+                        </a>
+                    </div>
+                </div>
+            </nav>
+            
+                <div class="flex items-center gap-4">
+                        <button class="relative p-3 hover:bg-gray-100 rounded-lg transition-colors" aria-label="Notificações"> 
+                            <i data-lucide="bell" class="text-primaria w-6 h-6"></i>
+                            <span class="absolute top-2 right-2 w-2 h-2 bg-destaque-vermelho rounded-full"></span>
+                        </button>
+                </div>
+        </div>
+    </header>
+    <main class="max-w-6xl mx-auto px-4 sm:px-8 py-8 ">
+        <div class="flex flex-col gap-6">
+        
+            <div class="bg-gradient-to-br from-[#222145] to-[#363464] rounded-3xl p-8 shadow-xl text-white">
+                <div class="grid lg:grid-cols-[1.2fr_1fr] gap-8 items-center">
+                    <div>
+                        <p class="text-white/70 font-medium mb-3">Saldo Disponível</p>
+                        <p class="text-5xl font-bold mb-8">R$ 1.234,00</p>
+                        
+                        <div class="flex gap-4 mt-6">
+                            <div class="efeito-vidro bg-white/10 px-6 py-3 rounded-xl flex-1 border border-white/10">
+                                <p class="text-white/60 text-xs mb-1">Receitas</p>
+                                <p class="font-semibold">R$ 2.500</p>
+                            </div>
+                            <div class="efeito-vidro bg-white/10 px-6 py-3 rounded-xl flex-1 border border-white/10">
+                                <p class="text-white/60 text-xs mb-1">Despesas</p>
+                                <p class="font-semibold">R$ 1.266</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-gradient-to-br from-destaque-vermelho to-[#a33527] rounded-2xl p-7 shadow-lg">
+                        <div class="flex justify-between items-start mb-8">
+                            <div>
+                                <p class="text-white/70 text-sm mb-1">Cartão Virtual</p>
+                                <p class="font-semibold text-2xl">GoldMulti</p>
+                            </div>
+                                <div class="w-12 h-10 bg-white/20 rounded efeito-vidro flex items-center justify-center">
+                                    <i data-lucide="eye-off"></i>
+                                </div>        
+                        </div>
+                        <div class="space-y-4">
+                            <p class="font-medium tracking-wider">•••• •••• •••• 4829</p>
+                            <div class="flex justify-between text-xs">
+                                <div>
+                                    <p class="text-white/70">Validade</p><p>12/26</p>
+                                </div>
+                                <div>
+                                    <p class="text-white/70">CVV</p><p>•••</p>
+                                </div>
+                            </div>
+                        </div>
+                        <button class="w-full mt-6 py-2.5 bg-white/20 hover:bg-white/30 rounded-lg transition-colors text-sm font-medium">
+                        Gerenciar Cartão
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+        <div class="bg-white rounded-2xl p-8 shadow-sm">
+            <h2 class="font-semibold text-xl text-primaria mb-6">Ações Rápidas</h2>
+                <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-6">
+                
+                <button class="flex flex-col items-center gap-3 group">
+                    <div class="w-16 h-16 bg-white rounded-2xl flex items-center justify-center shadow-md group-hover:shadow-lg group-hover:scale-105 transition-all border border-gray-50">
+                        <i data-lucide="arrow-up-right" class="text-primaria w-7 h-7"></i>
+                    </div>
+                    <span class="text-sm font-medium text-primaria">Transferir</span>
+                </button>
+                
+                <button class="flex flex-col items-center gap-3 group">
+                    <div class="w-16 h-16 bg-white rounded-2xl flex items-center justify-center shadow-md group-hover:shadow-lg group-hover:scale-105 transition-all border border-gray-50">
+                        <i data-lucide="credit-card" class="text-primaria w-7 h-7"></i>
+                    </div>
+                    <span class="text-sm font-medium text-primaria">Cartão</span>
+                </button>
+                
+                <button class="flex flex-col items-center gap-3 group">
+                    <div class="w-16 h-16 bg-white rounded-2xl flex items-center justify-center shadow-md group-hover:shadow-lg group-hover:scale-105 transition-all border border-gray-50">
+                        <i data-lucide="send" class="text-primaria w-7 h-7"></i>
+                    </div>
+                    <span class="text-sm font-medium text-primaria">Pagar</span>
+                </button>
+                
+                <button class="flex flex-col items-center gap-3 group">
+                    <div class="w-16 h-16 bg-white rounded-2xl flex items-center justify-center shadow-md group-hover:shadow-lg group-hover:scale-105 transition-all border border-gray-50">
+                        <i data-lucide="grid-3x3" class="text-primaria w-7 h-7"></i>
+                    </div>
+                    <span class="text-sm font-medium text-primaria">Serviços</span>
+                </button>
+                
+                <button class="flex flex-col items-center gap-3 group">
+                    <div class="w-16 h-16 bg-white rounded-2xl flex items-center justify-center shadow-md group-hover:shadow-lg group-hover:scale-105 transition-all border border-gray-50">
+                        <i data-lucide="wallet" class="text-primaria w-7 h-7"></i>
+                    </div>
+                    <span class="text-sm font-medium text-primaria">Extrato</span>
+                </button>
+                
+                <button class="flex flex-col items-center gap-3 group">
+                    <div class="w-16 h-16 bg-white rounded-2xl flex items-center justify-center shadow-md group-hover:shadow-lg group-hover:scale-105 transition-all border border-gray-50">
+                        <i data-lucide="trending-up" class="text-primaria w-7 h-7"></i>
+                    </div>
+                    <span class="text-sm font-medium text-primaria">Investir</span>
+                </button>
+                </div>
+        </div>
+
+        <div class="bg-white rounded-2xl p-8 shadow-sm">
+                <div class="flex items-center justify-between mb-8">
+                    <h2 class="font-semibold text-xl text-primaria">Resumo do Mês</h2>
+                        <button class="p-2 hover:bg-gray-100 rounded-lg transition-colors">
+                            <i data-lucide="search" class="text-gray-500 w-5"></i>
+                        </button>
+                </div>
+
+            <div class="grid md:grid-cols-2 gap-6 mb-8">
+                <div class="flex items-center justify-between p-6 bg-emerald-50 rounded-2xl border border-emerald-100">
+                    <div class="flex items-center gap-4">
+                        <div class="w-14 h-14 bg-emerald-500 rounded-xl flex items-center justify-center text-white">
+                            <i data-lucide="arrow-down-left" class="w-6"></i>
+                        </div>
+                        <div>
+                            <p class="text-sm text-gray-500 mb-1">Entradas</p>
+                            <p class="font-semibold text-xl text-primaria">R$ 2.500,00</p>
+                        </div>
+                    </div>
+                    <span class="text-sm font-medium text-emerald-600">+12%</span>
+                </div>
+
+                <div class="flex items-center justify-between p-6 bg-red-50 rounded-2xl border border-red-100">
+                    <div class="flex items-center gap-4">
+                        <div class="w-14 h-14 bg-destaque-vermelho rounded-xl flex items-center justify-center text-white">
+                            <i data-lucide="arrow-up-right" class="w-6"></i>
+                        </div>
+                        <div>
+                            <p class="text-sm text-gray-500 mb-1">Saídas</p>
+                            <p class="font-semibold text-xl text-primaria">R$ 1.266,00</p>
+                        </div>
+                    </div>
+                    <span class="text-sm font-medium text-destaque-vermelho">-8%</span>
+                </div>
+            </div>
+
+            <div class="bg-gray-50 p-6 rounded-2xl mb-8">
+                <h3 class="font-semibold text-base text-primaria mb-6">Fluxo de Caixa (últimos 6 meses)</h3>
+                
+                <div class="container-grafico h-64 flex items-end justify-between gap-4">
+                    
+                    <div class="flex-1 flex gap-1 h-full items-end relative">
+                        <div class="barra-grafico bg-destaque-verde rounded-t w-full" style="height: 73%;" title="R$ 2200"></div>
+                        <div class="barra-grafico bg-destaque-vermelho rounded-t w-full" style="height: 60%;" title="R$ 1800"></div>
+                        <span class="absolute -bottom-6 w-full text-center text-xs text-gray-500">Jan</span>
+                    </div>
+
+                    <div class="flex-1 flex gap-1 h-full items-end relative">
+                        <div class="barra-grafico bg-destaque-verde rounded-t w-full" style="height: 80%;" title="R$ 2400"></div>
+                        <div class="barra-grafico bg-destaque-vermelho rounded-t w-full" style="height: 63%;" title="R$ 1900"></div>
+                        <span class="absolute -bottom-6 w-full text-center text-xs text-gray-500">Fev</span>
+                    </div>
+
+                    <div class="flex-1 flex gap-1 h-full items-end relative">
+                        <div class="barra-grafico bg-destaque-verde rounded-t w-full" style="height: 70%;" title="R$ 2100"></div>
+                        <div class="barra-grafico bg-destaque-vermelho rounded-t w-full" style="height: 73%;" title="R$ 2200"></div>
+                        <span class="absolute -bottom-6 w-full text-center text-xs text-gray-500">Mar</span>
+                    </div>
+
+                    <div class="flex-1 flex gap-1 h-full items-end relative">
+                        <div class="barra-grafico bg-destaque-verde rounded-t w-full" style="height: 86%;" title="R$ 2600"></div>
+                        <div class="barra-grafico bg-destaque-vermelho rounded-t w-full" style="height: 56%;" title="R$ 1700"></div>
+                        <span class="absolute -bottom-6 w-full text-center text-xs text-gray-500">Abr</span>
+                    </div>
+
+                    <div class="flex-1 flex gap-1 h-full items-end relative">
+                        <div class="barra-grafico bg-destaque-verde rounded-t w-full" style="height: 93%;" title="R$ 2800"></div>
+                        <div class="barra-grafico bg-destaque-vermelho rounded-t w-full" style="height: 70%;" title="R$ 2100"></div>
+                        <span class="absolute -bottom-6 w-full text-center text-xs text-gray-500">Mai</span>
+                    </div>
+
+                    <div class="flex-1 flex gap-1 h-full items-end relative">
+                        <div class="barra-grafico bg-destaque-verde rounded-t w-full" style="height: 83%;" title="R$ 2500"></div>
+                        <div class="barra-grafico bg-destaque-vermelho rounded-t w-full" style="height: 42%;" title="R$ 1266"></div>
+                        <span class="absolute -bottom-6 w-full text-center text-xs text-gray-500">Jun</span>
+                    </div>
+
+                </div>
+            </div>
+
+            <div>
+                <h3 class="font-semibold text-lg text-primaria mb-6">Últimas Transações</h3>
+                <div class="flex flex-col">
+                    
+                    <div class="flex items-center gap-4 py-4 hover:bg-gray-50 rounded-lg px-3 transition-colors cursor-pointer border-b border-gray-100 last:border-0">
+                        <div class="w-11 h-11 bg-white shadow-sm border border-gray-100 rounded-xl flex items-center justify-center text-primaria">
+                            <i data-lucide="car" class="w-5"></i>
+                        </div>
+                        <div class="flex-1">
+                            <p class="font-medium text-sm text-primaria">Compra no débito</p>
+                            <p class="text-xs text-gray-500">Uber Sp Bra</p>
+                        </div>
+                        <p class="font-semibold text-sm text-primaria opacity-70">-R$25,00</p>
+                        </div>
+
+                    <div class="flex items-center gap-4 py-4 hover:bg-gray-50 rounded-lg px-3 transition-colors cursor-pointer border-b border-gray-100 last:border-0">
+                        <div class="w-11 h-11 bg-white shadow-sm border border-gray-100 rounded-xl flex items-center justify-center text-primaria">
+                            <i data-lucide="utensils-crossed" class="w-5"></i>
+                        </div>
+                        <div class="flex-1">
+                            <p class="font-medium text-sm text-primaria">Compra no pix</p>
+                            <p class="text-xs text-gray-500">Ifood Sp Bra</p>
+                        </div>
+                        <p class="font-semibold text-sm text-primaria opacity-70">-R$25,00</p>
+                    </div>
+
+                    <div class="flex items-center gap-4 py-4 hover:bg-gray-50 rounded-lg px-3 transition-colors cursor-pointer border-b border-gray-100 last:border-0">
+                        <div class="w-11 h-11 bg-white shadow-sm border border-gray-100 rounded-xl flex items-center justify-center text-primaria">
+                            <i data-lucide="arrow-down-left" class="w-5"></i>
+                        </div>
+                        <div class="flex-1">
+                            <p class="font-medium text-sm text-primaria">Pix recebido</p>
+                            <p class="text-xs text-gray-500">James P. Sullivan</p>
+                        </div>
+                        <p class="font-semibold text-sm text-destaque-verde opacity-80">+R$400,00</p>
+                    </div>
+
+                </div>
+                <button class="w-full mt-4 py-3 text-sm font-medium text-primaria hover:bg-gray-50 rounded-lg transition-colors">
+                    Ver todas as transações
+                </button>
+            </div>
+
+    </div>
+
+        </div>
+    </main>
+<footer class="bg-white text-primaria py-12 border-t border-gray-100 mt-auto">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    
+    <nav class="flex flex-wrap justify-center gap-x-8 gap-y-4" aria-label="Footer">
+        <a href="#" class="text-sm hover:text-destaque-verde transition-colors">Sobre nós</a>
+        <a href="#" class="text-sm hover:text-destaque-verde transition-colors">Blog</a>
+        <a href="#" class="text-sm hover:text-destaque-verde transition-colors">Vagas</a>
+        <a href="#" class="text-sm hover:text-destaque-verde transition-colors">Imprensa</a>
+        <a href="#" class="text-sm hover:text-destaque-verde transition-colors">Acessibilidade</a>
+        <a href="#" class="text-sm hover:text-destaque-verde transition-colors">Parceiros</a>
+    </nav>
+
+    <div class="mt-8 flex justify-center gap-6">
+        <a href="#" class="text-destaque-vermelho hover:text-primaria transition-colors">
+            <span class="sr-only">Facebook</span>
+            <i data-lucide="facebook" class="w-6 h-6"></i>
+        </a>
+
+        <a href="#" class="text-destaque-vermelho hover:text-primaria transition-colors">
+            <span class="sr-only">Instagram</span>
+            <i data-lucide="instagram" class="w-6 h-6"></i>
+        </a>
+
+        <a href="#" class="text-destaque-vermelho hover:text-primaria transition-colors">
+            <span class="sr-only">Twitter / X</span>
+            <i data-lucide="twitter" class="w-6 h-6"></i>
+        </a>
+
+        <a href="https://github.com/JvictorG2/Atividade-FIAP-Cap-9" class="text-destaque-vermelho hover:text-primaria transition-colors">
+            <span class="sr-only">GitHub</span>
+            <i data-lucide="github" class="w-6 h-6"></i>
+        </a>
+
+        <a href="#" class="text-destaque-vermelho hover:text-primaria transition-colors">
+            <span class="sr-only">YouTube</span>
+            <i data-lucide="youtube" class="w-6 h-6"></i>
+        </a>
+    </div>
+
+    <p class="mt-8 text-center text-xs text-gray-400">
+        &copy; 2025 Minha Fintech, Inc. Todos os direitos reservados.
+    </p>
+    </div>
+</footer>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>

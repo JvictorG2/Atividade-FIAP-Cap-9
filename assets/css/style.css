@@ -1,0 +1,38 @@
+.barra-grafico {
+  transition: height 1s ease-out;
+  cursor: pointer;
+  position: relative;
+}
+
+.barra-grafico:hover::after {
+  content: attr(title);
+  position: absolute;
+  top: -30px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #222145;
+  color: white;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 11px;
+  white-space: nowrap;
+  z-index: 10
+  min-height 10; 
+}
+
+.efeito-vidro {
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.container-grafico {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+}
+
+@media (max-width: 768px) {
+  .ocultar-mobile {
+    display: none;
+  }
+}
